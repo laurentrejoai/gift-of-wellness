@@ -101,7 +101,7 @@ export default function Page() {
             <span className="bow" aria-hidden="true">🎀</span>
             <div className="tag-body">
               <div className="label">The gift</div>
-              <div className="name">A Restorative Wellness Facial with Rachel</div>
+              <div className="name">A Restorative Wellness Facial with our aesthetician</div>
             </div>
           </div>
 
