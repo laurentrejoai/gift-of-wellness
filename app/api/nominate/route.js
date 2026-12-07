@@ -3,8 +3,8 @@ import { getPool, ensureTable } from "../../../lib/db";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// Central time: opens Tue Dec 8 12:00 AM, closes Wed Dec 16 11:59 PM
-const OPENS = Date.parse("2026-12-08T06:00:00Z");
+// Central time: opens Mon Dec 7 (now), closes Wed Dec 16 11:59 PM
+const OPENS = Date.parse("2026-12-07T06:00:00Z");
 const CLOSES = Date.parse("2026-12-17T06:00:00Z");
 
 const clean = (v, max) => (typeof v === "string" ? v.trim().slice(0, max) : "");
@@ -23,7 +23,7 @@ export async function POST(req) {
   const preview = body.preview === true;
   const now = Date.now();
   if (!preview && (now < OPENS || now >= CLOSES)) {
-    return Response.json({ error: "Nominations are open December 8 to 16." }, { status: 403 });
+    return Response.json({ error: "Nominations are open December 7 to 16." }, { status: 403 });
   }
 
   const row = {

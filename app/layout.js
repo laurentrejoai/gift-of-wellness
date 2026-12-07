@@ -6,7 +6,7 @@ const sans = Manrope({ subsets: ["latin"], weight: ["400", "500", "600"], variab
 
 export const metadata = {
   title: "Give the Gift of Wellness | Abundant Life Wellness Center",
-  description: "Nominate someone who deserves a little care this Christmas. Nominations are open December 8 to 16.",
+  description: "Nominate someone who deserves a little care this Christmas. Nominations are open December 7 to 16.",
   openGraph: {
     title: "Give the Gift of Wellness",
     description: "Nominate someone who deserves a little care this Christmas.",

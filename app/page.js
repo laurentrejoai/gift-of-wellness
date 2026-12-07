@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-// Central time: opens Tue Dec 8 12:00 AM, closes Wed Dec 16 11:59 PM
-const OPENS = Date.parse("2026-12-08T06:00:00Z");
+// Central time: opens Mon Dec 7 (now), closes Wed Dec 16 11:59 PM
+const OPENS = Date.parse("2026-12-07T06:00:00Z");
 const CLOSES = Date.parse("2026-12-17T06:00:00Z");
 const MAX_STORY = 1500;
 
@@ -106,14 +106,14 @@ export default function Page() {
           </div>
 
           <div className="dates">
-            <div className="date"><b>Dec 8</b><small>Nominations open</small></div>
+            <div className="date"><b>Dec 7</b><small>Nominations open</small></div>
             <div className="date"><b>Dec 16</b><small>Nominations close</small></div>
             <div className="date reveal"><b>Dec 21</b><small>Winner revealed</small></div>
           </div>
 
           {phase === "soon" && (
             <div className="tag notice">
-              <p style={{ margin: 0 }}>Nominations open <b>Tuesday, December 8</b>. Check back then.</p>
+              <p style={{ margin: 0 }}>Nominations open <b>Monday, December 7</b>. Check back then.</p>
             </div>
           )}
 
@@ -159,6 +159,8 @@ export default function Page() {
                 <label htmlFor="website">Website</label>
                 <input id="website" type="text" tabIndex={-1} autoComplete="off" value={form.website} onChange={set("website")} />
               </div>
+
+              <p className="fine">Your nominee must be 18 or older and able to come into our Fort Worth office to receive their gift.</p>
 
               <button className="btn" type="submit" disabled={status === "sending"}>
                 {status === "sending" ? "Sending…" : "Send my nomination"}
